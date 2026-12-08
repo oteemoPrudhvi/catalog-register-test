@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: catalog-register-test
+  description: "catalog-register-test by manual"
+  annotations:
+    github.com/project-slug: oteemoPrudhvi/catalog-register-test
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - python
+  links:
+    - url: https://github.com/oteemoPrudhvi/catalog-register-test
+      title: Repository
+      icon: github
+spec:
+  type: library
+  lifecycle: experimental
+  owner: user:default/njukuri-oteemo-com

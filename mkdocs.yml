@@ -1,0 +1,8 @@
+site_name: catalog-register-test
+site_description: "catalog-register-test by manual"
+repo_url: https://github.com/oteemoPrudhvi/catalog-register-test
+edit_uri: edit/dev/docs/
+nav:
+  - Home: index.md
+plugins:
+  - techdocs-core
